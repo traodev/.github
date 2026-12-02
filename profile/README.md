@@ -1,32 +1,54 @@
-<div align="center">
-
-<img src=".assets/banner.svg" alt="Nicolas, backend, low-level and game developer" width="100%" />
-
-<br/>
+ <div align="center">
 
 [![WakaTime](https://wakatime.com/badge/user/ff380522-ce4c-41eb-b42f-d270ce1920e0.svg)](https://wakatime.com/@ff380522-ce4c-41eb-b42f-d270ce1920e0)
 ![Profile views](https://komarev.com/ghpvc/?username=traodev&label=Profile%20views&color=2c5364&style=flat)
 ![Followers](https://img.shields.io/github/followers/traodev?style=flat&logo=github&color=2c5364)
 
-<img src=".assets/about.svg" alt="About me" width="100%" />
+</div>
 
-<img src=".assets/stack.svg" alt="Stack" width="100%" />
+Hi, I'm Nicolas, also known as **TRAO**! I'm a developer from France with a strong interest in backend engineering, low-level programming, and game development.
 
-<img src=".assets/stats.svg" alt="Stats and activity" width="100%" />
+I enjoy understanding how things work under the hood, designing systems, and building software from the ground up.
 
-<br/>
+My main focus is on Java development, backend architecture, infrastructure, and game technologies. I'm always exploring new concepts and looking for ways to improve my engineering skills.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=traodev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=traodev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+## What I'm into
 
-<img src="https://streak-stats.demolab.com?user=traodev&theme=tokyonight&hide_border=true&background=0d1117" />
+- **Backend engineering** <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="16" align="absmiddle" alt="Java"> <img src="https://cdn.simpleicons.org/docker/2496ED" width="16" align="absmiddle" alt="Docker"> <img src="https://cdn.simpleicons.org/linux/FCC624" width="16" align="absmiddle" alt="Linux"><br>
+  Building backend services, APIs, distributed systems, and scalable architectures, mainly with Java, Docker, and Linux.
+
+- **Low-level programming** <img src="https://cdn.simpleicons.org/rust/DEA584" width="16" align="absmiddle" alt="Rust"> <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="16" align="absmiddle" alt="C++"><br>
+  Exploring system internals, performance, memory management, and how software interacts with hardware.
+
+- **Game development** <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="16" align="absmiddle" alt="Java"><br>
+  Developing Minecraft server software, gameplay systems, custom APIs, and game frameworks.
+
+- **Infrastructure & DevOps** <img src="https://cdn.simpleicons.org/docker/2496ED" width="16" align="absmiddle" alt="Docker"> <img src="https://cdn.simpleicons.org/linux/FCC624" width="16" align="absmiddle" alt="Linux"> <img src="https://cdn.simpleicons.org/rabbitmq/FF6600" width="16" align="absmiddle" alt="RabbitMQ"> <img src="https://cdn.simpleicons.org/redis/FF4438" width="16" align="absmiddle" alt="Redis"><br>
+  Working with Linux environments, Docker, Docker Compose, RabbitMQ, Redis, and distributed infrastructure.
+
+## Technologies
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,kotlin,rust,cpp,c,ts,js,python&theme=dark" alt="Programming languages" />
+
+**Tools & infrastructure**
+
+<img src="https://skillicons.dev/icons?i=docker,linux,redis,mongodb,git,github,gradle,rabbitmq,maven&theme=dark" alt="Tools and infrastructure" />
+
+## Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=traodev&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="80%" alt="Contribution graph" />
+
+<img src="https://streak-stats.demolab.com?user=traodev&theme=tokyonight&hide_border=true&background=0d1117" width="80%" alt="GitHub streak" />
 
 <a href="https://wakatime.com">
-<img src="https://wakatime.com/share/@TRAO/0a3a01e9-3211-4487-8cb5-3a94f131a7da.png" />
+<img src="https://wakatime.com/share/@TRAO/0a3a01e9-3211-4487-8cb5-3a94f131a7da.png" width="80%" alt="WakaTime activity" />
 </a>
 
-<br/><br/>
-
-<img src=".assets/footer.svg" alt="Building, breaking, and learning along the way" width="100%" />
-
 </div>
+
+## Contact
+- **Discord:** `@traodev`
