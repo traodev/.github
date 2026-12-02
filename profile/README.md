@@ -1,7 +1,6 @@
  <div align="center">
 
 [![WakaTime](https://wakatime.com/badge/user/ff380522-ce4c-41eb-b42f-d270ce1920e0.svg)](https://wakatime.com/@ff380522-ce4c-41eb-b42f-d270ce1920e0)
-![Profile views](https://komarev.com/ghpvc/?username=traodev&label=Profile%20views&color=2c5364&style=flat)
 ![Followers](https://img.shields.io/github/followers/traodev?style=flat&logo=github&color=2c5364)
 
 </div>
@@ -39,8 +38,6 @@ My main focus is on Java development, backend architecture, infrastructure, and 
 ## Activity
 
 <div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=traodev&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="80%" alt="Contribution graph" />
 
 <img src="https://streak-stats.demolab.com?user=traodev&theme=tokyonight&hide_border=true&background=0d1117" width="80%" alt="GitHub streak" />
 
