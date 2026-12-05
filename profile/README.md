@@ -35,6 +35,11 @@ My main focus is on Java development, backend architecture, infrastructure, and 
 
 <img src="https://skillicons.dev/icons?i=docker,linux,redis,mongodb,git,github,gradle,rabbitmq,maven&theme=dark" alt="Tools and infrastructure" />
 
+## Private Projects
+
+- **Sentinel** · `2026` <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="16" align="absmiddle" alt="Java"> <img src="https://cdn.simpleicons.org/gradle/02303A" width="16" align="absmiddle" alt="Gradle"><br>
+  A high-performance Minecraft proxy designed to support every Minecraft version from 1.8 to the latest release. Built in Java, Sentinel focuses on efficient network communication, protocol compatibility, and scalable server connectivity, providing a unified proxy layer across multiple Minecraft versions.
+
 ## Activity
 
 <div align="center">
@@ -48,4 +53,5 @@ My main focus is on Java development, backend architecture, infrastructure, and 
 </div>
 
 ## Contact
+
 - **Discord:** `@traodev`
