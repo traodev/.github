@@ -35,11 +35,13 @@ My main focus is on Java development, backend architecture, infrastructure, and 
 
 <img src="https://skillicons.dev/icons?i=docker,linux,redis,mongodb,git,github,gradle,rabbitmq,maven&theme=dark" alt="Tools and infrastructure" />
 
-## Private Projects
+## Personal Projects
 
 - **Sentinel** · `2026` <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="16" align="absmiddle" alt="Java"> <img src="https://cdn.simpleicons.org/gradle/02303A" width="16" align="absmiddle" alt="Gradle"><br>
   A high-performance Minecraft proxy designed to support every Minecraft version from 1.8 to the latest release. Built in Java, Sentinel focuses on efficient network communication, protocol compatibility, and scalable server connectivity, providing a unified proxy layer across multiple Minecraft versions.
 
+- **Rustgot** · `2026` <img src="https://cdn.simpleicons.org/rust/DEA584" width="16" align="absmiddle" alt="Rust"> <img src="https://cdn.simpleicons.org/openjdk/ED8B00" width="16" align="absmiddle" alt="Java"><br>
+  A next-generation Minecraft server software inspired by Spigot, built entirely in Rust and targeting the latest Minecraft version. Rustgot aims to combine Rust's performance, memory safety, and efficiency with the flexibility of the existing Java plugin ecosystem, providing compatibility with Java-based Spigot plugins through an integrated interoperability layer.
 ## Activity
 
 <div align="center">
